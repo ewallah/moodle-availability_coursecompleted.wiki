@@ -1,5 +1,7 @@
 <h3>History:</h3>
 
+GPL 3 licence:   10 Apr 2018<br>
+GDPR:             1 Apr 2018<br>
 Doc fix:         19 Dec 2017<br>
 Phpunit:          1 May 2017<br>
 Behat:           13 Sep 2016<br>
