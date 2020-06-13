@@ -1,6 +1,7 @@
 <h3>History:</h3>
 
-* Section 0 removal: 3 Jun 2019<br>
+* Better behat:      13 Jun 2020<br>
+* Section 0 removal:  3 Jun 2019<br>
 * GPL 3 licence:     10 Apr 2018<br>
 * GDPR:               1 Apr 2018<br>
 * Doc fix:           19 Dec 2017<br>
